@@ -6,7 +6,7 @@ Find outdated instructions across a lesson video, a short reel and a PDF handout
 
 ## Workflow screenshot
 
-![Original Arabic workflow in the n8n editor](screenshots/workflow.jpg)
+![Original Arabic workflow in the n8n editor](screenshot.jpg)
 
 > **Note:** The screenshot shows the original Arabic workflow. The downloadable workflow is fully translated into English.
 
